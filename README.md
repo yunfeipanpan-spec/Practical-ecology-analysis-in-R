@@ -1,4 +1,4 @@
-# Ecology Analysis in R
+# Practical Ecology Analysis in R
 
 **Ecology Analysis Casebook: innovative re-analyses of published research data and open datasets, teaching beginners ecology through real examples — in R.**
 
